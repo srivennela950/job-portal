@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Jobs</title>
+</head>
+<body>
+
+<h2>Search Jobs</h2>
+
+<form method="GET">
+    <input type="text"
+           name="keyword"
+           placeholder="Enter Job Title">
+    <input type="submit" value="Search">
+</form>
+
+<br>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Title</th>
+        <th>Skills</th>
+        <th>Salary</th>
+        <th>Location</th>
+        <th>Company</th>
+    </tr>
+
+    {% for job in jobs %}
+    <tr>
+        <td>{{ job.title }}</td>
+        <td>{{ job.skills_required }}</td>
+        <td>{{ job.salary }}</td>
+        <td>{{ job.location }}</td>
+        <td>{{ job.company.company_name }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

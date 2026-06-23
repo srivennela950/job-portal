@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add User</title>
+</head>
+<body>
+
+<h2>Add User</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    Phone: <input type="text" name="phone"><br><br>
+    Password: <input type="password" name="password"><br><br>
+    Skills: <input type="text" name="skills"><br><br>
+
+    <input type="submit" value="Save User">
+</form>
+
+</body>
+</html>

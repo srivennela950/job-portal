@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit User</title>
+</head>
+<body>
+
+<h2>Edit User</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    Name:
+    <input type="text" name="name" value="{{ user.name }}">
+    <br><br>
+
+    Email:
+    <input type="email" name="email" value="{{ user.email }}">
+    <br><br>
+
+    Phone:
+    <input type="text" name="phone" value="{{ user.phone }}">
+    <br><br>
+
+    Skills:
+    <input type="text" name="skills" value="{{ user.skills }}">
+    <br><br>
+
+    <input type="submit" value="Update User">
+</form>
+
+</body>
+</html>

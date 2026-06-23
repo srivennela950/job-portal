@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jobs</title>
+</head>
+<body>
+
+<h2>All Jobs</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Skills</th>
+        <th>Salary</th>
+        <th>Location</th>
+        <th>Company</th>
+    </tr>
+
+    {% for job in jobs %}
+    <tr>
+        <td>{{ job.id }}</td>
+        <td>{{ job.title }}</td>
+        <td>{{ job.skills_required }}</td>
+        <td>{{ job.salary }}</td>
+        <td>{{ job.location }}</td>
+        <td>{{ job.company.company_name }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

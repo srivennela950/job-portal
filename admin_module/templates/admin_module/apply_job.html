@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Job</title>
+</head>
+<body>
+
+<h2>Apply for Job</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    User ID:
+    <input type="number" name="user_id"><br><br>
+
+    Job ID:
+    <input type="number" name="job_id"><br><br>
+
+    <input type="submit" value="Apply">
+</form>
+
+</body>
+</html>

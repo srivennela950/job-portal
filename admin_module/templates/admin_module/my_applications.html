@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Applications</title>
+</head>
+<body>
+
+<h2>My Applied Jobs</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Job Title</th>
+        <th>Company</th>
+        <th>Applied Date</th>
+        <th>Status</th>
+    </tr>
+
+    {% for app in applications %}
+    <tr>
+        <td>{{ app.job.title }}</td>
+        <td>{{ app.job.company.company_name }}</td>
+        <td>{{ app.applied_at }}</td>
+        <td>{{ app.status }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
